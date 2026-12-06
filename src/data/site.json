@@ -2,10 +2,10 @@
   "name": "ZONGO Noufou",
   "firstName": "Noufou",
   "lastName": "Zongo",
-  "role": "Software Engineer | Backend Developer | Network & Cybersecurity Enthusiast",
+  "role": "Backend Developer | Network & Cybersecurity Enthusiast",
   "location": "Ouagadougou, Burkina Faso",
   "timezone": "Africa/Ouagadougou",
-  "siteUrl": null,
+  "siteUrl": "https://zongonoufou.vercel.app",
   "email": "zongonoufou30@gmail.com",
   "github": "https://github.com/zongonoufou",
   "linkedin": null,
@@ -13,7 +13,7 @@
     "formspreeId": null,
     "web3formsKey": null
   },
-  "portrait": null,
+  "portrait": "/images/uploads/whatsapp-image-2026-12-06-at-19-10-22-mxc7vspl.jpg",
   "portraitAlt": "Portrait professionnel de ZONGO Noufou",
   "cvUrl": "/cv/CV_Noufou_Zongo.pdf",
   "projectLinks": {
