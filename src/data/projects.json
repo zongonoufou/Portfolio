@@ -1,0 +1,127 @@
+[
+  {
+    "id": "fatcon",
+    "title": "FATCON / FATO Emploi",
+    "category": "backend",
+    "eyebrow": "BACKEND ENGINEERING · RECRUTEMENT",
+    "summary": "Connecter les bons talents aux bonnes opportunités grâce à la recherche sémantique.",
+    "image": "/images/fatcon-preview.svg",
+    "imageAlt": "Illustration conceptuelle de FATO Emploi : profils candidats, recherche et traitement des CV.",
+    "stack": [
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Vector Search"
+    ],
+    "status": "Projet de plateforme",
+    "role": "Conception d’API & architecture Backend",
+    "context": "Le recrutement implique de rapprocher des parcours parfois très différents des besoins exprimés dans les offres. FATCON / FATO Emploi explore une mise en relation plus pertinente entre candidats et recruteurs.",
+    "approach": "Une plateforme de recrutement articulée autour d’API, du traitement de documents PDF et d’une recherche sémantique. Les embeddings et Supabase Vector soutiennent le rapprochement entre CV et opportunités.",
+    "contributions": [
+      "Conception des API Backend avec FastAPI.",
+      "Traitement automatique de CV au format PDF.",
+      "Matching sémantique entre profils candidats et offres.",
+      "Organisation de l’architecture Backend et des données.",
+      "Interface React et Tailwind CSS."
+    ],
+    "architecture": [
+      "CV · PDF",
+      "API FastAPI",
+      "Embeddings",
+      "Supabase Vector",
+      "Matching"
+    ],
+    "outcome": "Un projet qui relie ingénierie Backend, traitement documentaire et recherche vectorielle. Aucun chiffre de performance ni état de déploiement public n’a été communiqué.",
+    "color": "blue"
+  },
+  {
+    "id": "safemama",
+    "title": "SafeMama.AI",
+    "category": "design",
+    "eyebrow": "PRODUCT DESIGN · SANTÉ",
+    "summary": "Penser une expérience numérique au service de la santé maternelle et de la vaccination.",
+    "image": "/images/safemama-preview.svg",
+    "imageAlt": "Maquette conceptuelle SafeMama.AI autour du parcours de santé maternelle et de la vaccination.",
+    "stack": [
+      "Analyse des besoins",
+      "UI/UX",
+      "Architecture"
+    ],
+    "status": "Analyse & conception",
+    "role": "Analyse des besoins, conception logicielle & UI/UX",
+    "context": "La santé maternelle et la vaccination nécessitent des parcours compréhensibles, structurés autour des besoins réels des personnes concernées. SafeMama.AI est un projet de plateforme consacré à ces enjeux.",
+    "approach": "Commencer par comprendre les besoins, puis définir les parcours, les maquettes et l’architecture applicative avant d’envisager les étapes de développement.",
+    "contributions": [
+      "Analyse des besoins liés à la santé maternelle et à la vaccination.",
+      "Conception logicielle et structuration des parcours.",
+      "Travaux de maquettage UI/UX.",
+      "Réflexion sur l’architecture applicative."
+    ],
+    "architecture": [
+      "Besoins",
+      "Parcours",
+      "Maquettes UI/UX",
+      "Architecture"
+    ],
+    "outcome": "Le périmètre présenté est celui de l’analyse et de la conception. Aucune fonctionnalité en production, utilisation clinique ou performance d’intelligence artificielle n’est revendiquée.",
+    "color": "lavender"
+  },
+  {
+    "id": "reprotect",
+    "title": "REPROTECT",
+    "category": "security",
+    "eyebrow": "CYBERSÉCURITÉ · HACK2SKILL",
+    "summary": "Un projet de cybersécurité enregistré dans le cadre d’un challenge Hack2skill.",
+    "image": "/images/reprotect-preview.svg",
+    "imageAlt": "Identité conceptuelle REPROTECT : un bouclier sur une grille technique, projet enregistré chez Hack2skill.",
+    "stack": [
+      "Cybersécurité",
+      "Hack2skill"
+    ],
+    "status": "Projet enregistré",
+    "role": "Rôle et contributions à documenter",
+    "context": "REPROTECT est un projet de cybersécurité enregistré dans le cadre d’un challenge Hack2skill. Cette inscription est le seul jalon confirmé présenté ici.",
+    "approach": "Le périmètre fonctionnel, les choix d’architecture et l’état du développement restent à documenter. Cette fiche est volontairement limitée aux informations disponibles.",
+    "contributions": [
+      "Enregistrement du projet dans le cadre du challenge Hack2skill."
+    ],
+    "architecture": [],
+    "outcome": "Enregistrement du projet confirmé. Aucune fonctionnalité développée, démonstration, récompense ou validation technique n’est annoncée.",
+    "disclosure": "Transparence : les fonctionnalités et les contributions techniques seront ajoutées uniquement lorsqu’elles pourront être documentées.",
+    "color": "sand"
+  },
+  {
+    "id": "cyberlab",
+    "title": "Cybersecurity Home Lab",
+    "category": "security",
+    "eyebrow": "BLUE TEAM · SYSTÈMES & RÉSEAUX",
+    "summary": "Un environnement isolé pour explorer, observer et mieux comprendre la défense des systèmes.",
+    "image": "/images/lab-preview.svg",
+    "imageAlt": "Schéma conceptuel du laboratoire : Kali Linux, Ubuntu Server et Wazuh dans un environnement VirtualBox isolé.",
+    "stack": [
+      "Wazuh",
+      "Kali Linux",
+      "Wireshark",
+      "Nmap"
+    ],
+    "status": "Apprentissage continu",
+    "role": "Pratique en laboratoire & apprentissage technique",
+    "context": "Relier les connaissances théoriques à la pratique passe par un environnement où l’on peut expérimenter sans exposer de systèmes réels. Ce laboratoire accompagne ma progression vers la cybersécurité défensive.",
+    "approach": "Un cadre de travail virtualisé avec Kali Linux, Ubuntu Server et VirtualBox, pour explorer l’analyse réseau, la découverte de services ainsi que la supervision et la détection avec Wazuh.",
+    "contributions": [
+      "Travaux pratiques dans des environnements virtualisés.",
+      "Découverte réseau avec Nmap et analyse de flux avec Wireshark.",
+      "Exploration de Wazuh, des journaux et de la supervision SIEM.",
+      "Documentation progressive des apprentissages et des analyses."
+    ],
+    "architecture": [
+      "VirtualBox",
+      "Kali Linux",
+      "Ubuntu Server",
+      "Wazuh · SIEM"
+    ],
+    "outcome": "Un espace d’apprentissage évolutif, et non la démonstration d’une expertise senior. Les analyses techniques et les write-ups CTF seront ajoutés lorsqu’ils seront disponibles.",
+    "disclosure": "Les exemples de commandes sont pédagogiques et destinés uniquement à un laboratoire isolé ou à des systèmes explicitement autorisés.",
+    "color": "sage"
+  }
+]

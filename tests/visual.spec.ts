@@ -1,0 +1,31 @@
+import { test, expect } from '@playwright/test';
+import fs from 'node:fs';
+
+test('inspection visuelle desktop et mobile', async ({ page }) => {
+  fs.mkdirSync('qa', { recursive: true });
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready);
+  await page.waitForTimeout(1000);
+  await page.screenshot({ path: 'qa/desktop.png' });
+  console.log('Fonts', await page.evaluate(() => ({ manrope: document.fonts.check('500 68px Manrope'), mono: document.fonts.check('400 12px "IBM Plex Mono"') })));
+  console.log('Hero heading', await page.locator('h1').boundingBox());
+  await page.locator('#projets').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(750);
+  await page.screenshot({ path: 'qa/projects.png' });
+  await page.locator('#apropos').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(750);
+  await page.screenshot({ path: 'qa/about.png' });
+  await page.locator('#cyberlab').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(750);
+  await page.screenshot({ path: 'qa/lab.png' });
+  await page.locator('#contact').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(750);
+  await page.screenshot({ path: 'qa/contact.png' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await page.waitForTimeout(1000);
+  await page.screenshot({ path: 'qa/mobile.png' });
+  expect(errors).toEqual([]);
+});

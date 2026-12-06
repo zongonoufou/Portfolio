@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" fill="none">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1000" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#242e31"/><stop offset="1" stop-color="#142026"/></linearGradient><linearGradient id="shield" x1="520" y1="130" x2="850" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#d8cbaa" stop-opacity=".19"/><stop offset="1" stop-color="#d8cbaa" stop-opacity="0"/></linearGradient><pattern id="grid" width="43" height="43" patternUnits="userSpaceOnUse"><path d="M43 0H0V43" stroke="#d1c5a7" opacity=".055"/></pattern></defs>
+<rect width="1000" height="620" fill="url(#bg)"/><rect width="1000" height="620" fill="url(#grid)"/>
+<circle cx="726" cy="293" r="191" stroke="#b9aa8f" stroke-opacity=".14"/><circle cx="726" cy="293" r="233" stroke="#b9aa8f" stroke-opacity=".09" stroke-dasharray="3 8"/>
+<path d="M726 38v44m0 423v40M473 293h43m421 0h42" stroke="#b9aa8f" opacity=".25"/>
+<text x="43" y="51" fill="#b6b1a1" font-family="monospace" font-size="11" letter-spacing="2.4">REPROTECT / A SECURITY INITIATIVE</text>
+<rect x="52" y="149" width="171" height="30" rx="4" stroke="#706e60" stroke-opacity=".6"/><circle cx="68" cy="164" r="3" fill="#c4b38b"/><text x="81" y="168" fill="#c4b99f" font-family="monospace" font-size="9" letter-spacing="1">HACK2SKILL CHALLENGE</text>
+<text x="50" y="262" fill="#e3dece" font-family="sans-serif" font-size="55" font-weight="500" letter-spacing="-1">REPROTECT</text>
+<text x="54" y="303" fill="#9b9d97" font-family="sans-serif" font-size="17">La sécurité comme point de départ.</text>
+<path d="M55 350h260" stroke="#656e6b" stroke-opacity=".5"/>
+<text x="54" y="381" fill="#a7aa9f" font-family="monospace" font-size="10" letter-spacing="1.2">STATUS / PROJET ENREGISTRÉ</text>
+<text x="54" y="406" fill="#667774" font-family="monospace" font-size="10">Périmètre technique à documenter.</text>
+<path d="M726 129c-42 27-86 40-128 45v119c0 82 70 145 128 173 58-28 128-91 128-173V174c-42-5-86-18-128-45Z" fill="url(#shield)" stroke="#ad9f7d" stroke-width="1.5"/>
+<path d="M726 153c-34 20-72 34-105 39v101c0 65 53 120 105 147 52-27 105-82 105-147V192c-33-5-71-19-105-39Z" stroke="#a29472" stroke-opacity=".35"/>
+<path d="M726 129v337m-128-192h256" stroke="#b9ab88" stroke-opacity=".11" stroke-dasharray="4 6"/>
+<rect x="693" y="268" width="66" height="63" rx="8" fill="#263233" stroke="#c2b28a" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M708 268v-17c0-27 36-27 36 0v17" stroke="#c2b28a" stroke-width="2"/>
+<circle cx="726" cy="293" r="5" stroke="#d0c19c" stroke-width="1.5"/><path d="M726 299v12" stroke="#d0c19c" stroke-width="1.5"/>
+<path d="m600 174-13-3m11 119-13 1m141 175v15m129-307 13-3m-15 120 13 1" stroke="#b2a17a" stroke-opacity=".5"/>
+<path d="M54 529h28m-28-14v28m849-14h43m-14-14v28" stroke="#b2a17a" stroke-opacity=".35"/><text x="101" y="533" fill="#697773" font-family="monospace" font-size="9" letter-spacing="2">FROM INTENTION TO EXPLORATION.</text>
+</svg>

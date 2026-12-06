@@ -1,0 +1,50 @@
+{
+  "name": "ZONGO Noufou",
+  "firstName": "Noufou",
+  "lastName": "Zongo",
+  "role": "Software Engineer | Backend Developer | Network & Cybersecurity Enthusiast",
+  "location": "Ouagadougou, Burkina Faso",
+  "timezone": "Africa/Ouagadougou",
+  "siteUrl": null,
+  "email": null,
+  "github": null,
+  "linkedin": null,
+  "contactForm": {
+    "formspreeId": null,
+    "web3formsKey": null
+  },
+  "portrait": null,
+  "portraitAlt": "Portrait professionnel de ZONGO Noufou",
+  "cvUrl": "/cv/CV_Noufou_Zongo.pdf",
+  "projectLinks": {
+    "fatcon": {
+      "github": null,
+      "demo": null
+    },
+    "safemama": {
+      "github": null,
+      "demo": null
+    },
+    "reprotect": {
+      "github": null,
+      "demo": null
+    },
+    "cyberlab": {
+      "github": null,
+      "demo": null
+    }
+  },
+  "experienceDates": {
+    "education": null,
+    "web": null,
+    "universalMetal": null
+  },
+  "universalMetalResponsibilities": [],
+  "certifications": {
+    "obtained": [],
+    "completedCourses": [],
+    "inPreparation": []
+  },
+  "ctfWriteups": [],
+  "calls": []
+}

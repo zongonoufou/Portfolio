@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Le build ajoute Sitemap lorsque siteUrl est renseigné dans src/data/site.json.

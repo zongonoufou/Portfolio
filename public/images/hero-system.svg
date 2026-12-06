@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="570" viewBox="0 0 640 570" fill="none">
+  <title>Logiciel, infrastructure et sécurité : une architecture en construction</title>
+  <defs>
+    <linearGradient id="plate" x1="160" y1="150" x2="474" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#142638"/><stop offset="1" stop-color="#0d1723"/></linearGradient>
+    <linearGradient id="front" x1="90" y1="270" x2="460" y2="445" gradientUnits="userSpaceOnUse"><stop stop-color="#172b3e"/><stop offset="1" stop-color="#101b27"/></linearGradient>
+    <linearGradient id="core-top" x1="260" y1="150" x2="384" y2="203" gradientUnits="userSpaceOnUse"><stop stop-color="#a9dbf7"/><stop offset="1" stop-color="#68a8dc"/></linearGradient>
+    <linearGradient id="core-left" x1="256" y1="180" x2="322" y2="282" gradientUnits="userSpaceOnUse"><stop stop-color="#39719d"/><stop offset="1" stop-color="#163d60"/></linearGradient>
+    <linearGradient id="core-right" x1="320" y1="180" x2="388" y2="258" gradientUnits="userSpaceOnUse"><stop stop-color="#427ca6"/><stop offset="1" stop-color="#173248"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#4585b0" stop-opacity=".13"/><stop offset="1" stop-color="#4585b0" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#7899b5" opacity=".18"/></pattern>
+    <pattern id="lines" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .575 -1 .575 320 -50)"><path d="M36 0H0V36" stroke="#7392ab" stroke-width=".5" opacity=".13"/></pattern>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="top-clip"><path d="m102 222 220-127 230 133-220 127Z"/></clipPath>
+  </defs>
+  <ellipse cx="335" cy="277" rx="274" ry="262" fill="url(#halo)"/>
+  <rect x="45" y="35" width="548" height="487" fill="url(#dots)"/>
+  <path d="M19 359 319 186l303 175M31 398l288-166 289 167M64 441l255-147 253 146M105 481l214-123 211 122M164 513l155-89 158 91M91 225l404 234M143 197l402 233M195 167l398 230M246 138l351 203M28 313l330 191" stroke="#5d7a96" stroke-opacity=".11" stroke-width=".8"/>
+  <path d="M73 123V93h30m427 0h29v30M73 452v29h30m427 0h29v-29" stroke="#44617b" stroke-opacity=".4"/>
+  <text x="81" y="71" fill="#6d8198" font-family="monospace" font-size="8.5" letter-spacing="1.7">ENGINEERED WITH PURPOSE</text>
+  <path d="M321 89v386" stroke="#64acd7" stroke-opacity=".16" stroke-dasharray="3 6"/>
+  <ellipse cx="333" cy="450" rx="187" ry="30" fill="#030912" opacity=".65" filter="url(#shadow)"/>
+  <!-- Foundation / security -->
+  <path d="m102 350 230 133 220-127v17L332 501 102 367Z" fill="url(#front)" stroke="#2f465b" stroke-width=".9"/>
+  <path d="m102 350 220-127 230 133-220 127Z" fill="url(#plate)" stroke="#3b546d" stroke-width="1"/>
+  <path d="m116 350 206-119 216 125-206 119Z" stroke="#5e809c" stroke-opacity=".17"/>
+  <path d="m332 483 220-127" stroke="#6b9cbc" stroke-opacity=".6"/>
+  <path d="m150 375 91 53m115 27 91-53" stroke="#5f98c1" stroke-opacity=".38"/>
+  <g fill="#7cbfa8"><circle cx="124" cy="368" r="1.7"/><circle cx="132" cy="373" r="1.7"/><circle cx="140" cy="378" r="1.7"/></g>
+  <!-- Infrastructure -->
+  <path d="m102 285 230 133 220-127v17L332 436 102 302Z" fill="url(#front)" stroke="#2f465b" stroke-width=".9"/>
+  <path d="m102 285 220-127 230 133-220 127Z" fill="url(#plate)" stroke="#4a6780" stroke-width="1"/>
+  <path d="m332 418 220-127" stroke="#8db9d8" stroke-opacity=".5"/>
+  <path d="m138 285 184-106 193 112-183 106Z" stroke="#7096b5" stroke-opacity=".18"/>
+  <path d="m233 333 96 55 107-61m-299-36 97 56" stroke="#6c9aba" stroke-opacity=".3" stroke-dasharray="3 4"/>
+  <g stroke="#5b8bad" stroke-opacity=".42"><path d="m383 376 31-18m-20 24 31-18m-20 25 31-18m-20 24 31-18"/></g>
+  <g fill="#6bb3dd"><circle cx="123" cy="302" r="1.6"/><circle cx="131" cy="307" r="1.6"/><circle cx="139" cy="312" r="1.6"/></g>
+  <!-- Application / circuit board -->
+  <path d="m102 222 230 133 220-127v17L332 372 102 239Z" fill="url(#front)" stroke="#45657d" stroke-width="1"/>
+  <path d="m102 222 220-127 230 133-220 127Z" fill="url(#plate)" stroke="#7394b0" stroke-opacity=".7" stroke-width="1.1"/>
+  <g clip-path="url(#top-clip)"><rect x="83" y="85" width="490" height="286" fill="url(#lines)"/></g>
+  <path d="m113 222 209-120 219 126-209 120Z" stroke="#547795" stroke-opacity=".25"/>
+  <path d="m332 355 220-127" stroke="#9dcae8" stroke-opacity=".72"/>
+  <!-- Circuit traces -->
+  <g stroke="#6396bb" stroke-opacity=".6" stroke-width="1.15">
+    <path d="m279 226-46 27-45-26-24 14"/><path d="m287 237-38 22v17l-20 12"/>
+    <path d="m357 228 49 28 49-28 32 18"/><path d="m345 239 35 20v20l30 17"/>
+    <path d="m285 184-40-23-58 34"/><path d="m349 181 34-20 56 32"/>
+    <path d="m317 257v34l-26 15"/><path d="m322 170v-34l21-12"/>
+  </g>
+  <path d="m278 225-45 27-44-25" stroke="#91d3f9" stroke-width="1.25"/><path d="m357 228 49 28 49-28" stroke="#91d3f9" stroke-width="1.25"/>
+  <g fill="#101d2b" stroke="#6a9abb" stroke-width="1"><path d="m170 223 19-11 19 11-19 11Z"/><path d="m438 224 19-11 19 11-19 11Z"/><path d="m272 306 19-11 19 11-19 11Z"/><path d="m170 193 16-9 16 9-16 9Z"/><path d="m424 190 16-9 16 9-16 9Z"/></g>
+  <g fill="#a4c8df"><circle cx="189" cy="223" r="2"/><circle cx="457" cy="224" r="2"/><circle cx="291" cy="306" r="2"/></g>
+  <path d="m243 207 78-45 83 48-79 46Z" fill="#377ca8" opacity=".15" filter="url(#glow)"/>
+  <!-- The core -->
+  <path d="m254 173 65 38 65-38v65l-65 38-65-38Z" fill="url(#core-left)" stroke="#699cc4" stroke-width="1"/>
+  <path d="m319 211 65-38v65l-65 38Z" fill="url(#core-right)" stroke="#7fb5da" stroke-width=".8"/>
+  <path d="m254 173 65-38 65 38-65 38Z" fill="url(#core-top)" stroke="#b9e1fa" stroke-width="1"/>
+  <path d="m268 173 51-29 51 29-51 30Z" stroke="#d9f0ff" stroke-opacity=".45"/>
+  <path d="m284 173 35-20 35 20-35 20Z" fill="#c8e8fa" fill-opacity=".24" stroke="#eef9ff" stroke-opacity=".7"/>
+  <path d="m303 173 16-9 16 9-16 9Z" fill="#e4f5ff"/>
+  <path d="M319 212v63" stroke="#b0d9f4" stroke-opacity=".7"/>
+  <path d="m273 211 8 5-8 5m24 4-8-5 8-5" stroke="#b8dcf4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m341 218 10-1 10-11v15c0 10-9 19-10 20-2 0-10-2-10-12Z" stroke="#a9d9f5" stroke-width="1.2"/>
+  <path d="m346 224 4 2 7-11" stroke="#bee5f9" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Labels -->
+  <path d="M421 125h53v-24" stroke="#63859d" stroke-opacity=".5" stroke-dasharray="3 4"/>
+  <rect x="439" y="73" width="133" height="29" rx="5" fill="#101b28" stroke="#2a3c4f"/>
+  <path d="m451 83-4 4 4 4m9-8 4 4-4 4" stroke="#8ec8ed" stroke-width="1.1"/>
+  <text x="473" y="91" font-family="monospace" font-size="8" letter-spacing=".8" fill="#a3bdd2">BACKEND FIRST</text>
+  <path d="m478 323 66 38v30" stroke="#63859d" stroke-opacity=".4" stroke-dasharray="3 4"/>
+  <rect x="469" y="391" width="115" height="27" rx="4" fill="#101b28" stroke="#2a3c4f"/>
+  <circle cx="482" cy="404" r="2.6" fill="#8abbad"/>
+  <text x="493" y="407.2" font-family="monospace" font-size="7.5" letter-spacing=".8" fill="#b0c4d0">SECURITY MINDSET</text>
+  <!-- Engineer's notebook -->
+  <g>
+    <rect x="23" y="350" width="228" height="139" rx="8" fill="#050b12" opacity=".4" transform="translate(0 5)"/>
+    <rect x="23" y="345" width="228" height="139" rx="8" fill="#0d1520" stroke="#314153"/>
+    <path d="M23 375h228" stroke="#243244"/>
+    <circle cx="37" cy="360" r="2.5" fill="#58687d"/><circle cx="47" cy="360" r="2.5" fill="#58687d"/><circle cx="57" cy="360" r="2.5" fill="#58687d"/>
+    <text x="176" y="363" font-family="monospace" font-size="8" fill="#7890a7">engineer.py</text>
+    <text x="37" y="397" font-family="monospace" font-size="10" fill="#829bb6"><tspan fill="#a5b9e4">class</tspan><tspan fill="#c6d6e4"> Engineer:</tspan></text>
+    <text x="48" y="418" font-family="monospace" font-size="9.6" fill="#9cacc0">focus = <tspan fill="#94c7b6">"backend"</tspan></text>
+    <text x="48" y="437" font-family="monospace" font-size="9.6" fill="#9cacc0">mindset = <tspan fill="#94c7b6">"security"</tspan></text>
+    <text x="48" y="456" font-family="monospace" font-size="9.6" fill="#9cacc0">learning = <tspan fill="#8abce1">True</tspan><tspan fill="#8abce1"> ▏</tspan></text>
+  </g>
+  <path d="M285 529h27m10 0h27" stroke="#486780" stroke-opacity=".5"/><text x="367" y="533" fill="#60788e" font-family="monospace" font-size="8.5" letter-spacing="1.5">BUILD · CONNECT · SECURE</text>
+</svg>

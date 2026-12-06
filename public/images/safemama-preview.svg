@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" fill="none">
+<defs><linearGradient id="bg" x2="1000" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#e1dbea"/><stop offset="1" stop-color="#b7a9d0"/></linearGradient><filter id="s" x="-50%" y="-30%" width="200%" height="170%"><feDropShadow dy="17" stdDeviation="20" flood-color="#493b66" flood-opacity=".18"/></filter><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#79678c" opacity=".16"/></pattern></defs>
+<rect width="1000" height="620" fill="url(#bg)"/><rect width="1000" height="620" fill="url(#dots)"/>
+<circle cx="700" cy="320" r="254" stroke="#f4eff8" opacity=".5"/><circle cx="700" cy="320" r="307" stroke="#f4eff8" opacity=".32"/>
+<text x="43" y="51" fill="#6b567e" font-family="monospace" font-size="11" letter-spacing="2.4">SAFEMAMA.AI / CARE BY DESIGN</text>
+<path d="M101 179c-26-27-54 7-31 33l31 31 31-31c23-26-5-60-31-33Z" fill="#806198" fill-opacity=".15" stroke="#886b9e" stroke-width="1.7"/>
+<path d="M82 204h12l7-13 9 25 8-12h13" stroke="#846198" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="309" font-family="sans-serif" font-size="52" font-weight="600" letter-spacing="-2.5" fill="#463451">SafeMama<tspan fill="#8b6ca2">.AI</tspan></text>
+<text x="65" y="347" font-family="sans-serif" font-size="18" fill="#7c668e">Penser le soin.</text><text x="65" y="374" font-family="sans-serif" font-size="18" fill="#7c668e">Accompagner la vie.</text>
+<path d="M65 420h239" stroke="#aa94ba"/>
+<g font-family="monospace" font-size="8" letter-spacing="1" fill="#7c638e"><text x="65" y="449">BESOINS</text><text x="145" y="449">DESIGN</text><text x="225" y="449">ARCHITECTURE</text></g><path d="M121 445h13m-4-3 4 3-4 3m70-3h13m-4-3 4 3-4 3" stroke="#8b719d"/>
+<g transform="translate(541 87) rotate(9 160 290)" filter="url(#s)">
+<rect width="298" height="591" rx="43" fill="#f5f1f7" stroke="#b3a3c4" stroke-width="2"/><rect x="10" y="10" width="278" height="571" rx="34" fill="#fdfbfe"/><rect x="107" y="18" width="84" height="19" rx="10" fill="#e1d9e8"/>
+<text x="27" y="32" font-family="sans-serif" font-size="9" font-weight="700" fill="#79658b">9:41</text><path d="M251 26h12v5h-12Zm-9 1v4m-5-3v3" stroke="#79658b"/>
+<path d="M36 78c-8-9-17 2-10 10l10 10 10-10c7-8-2-19-10-10Z" fill="#987aac"/><text x="56" y="92" font-family="sans-serif" font-size="14" font-weight="600" fill="#634979">SafeMama<tspan fill="#aa91ba">.AI</tspan></text><circle cx="259" cy="87" r="12" fill="#eee6f3"/><path d="M256 87h6m-3-3v6" stroke="#967ba8"/>
+<text x="24" y="143" font-family="sans-serif" font-size="11" fill="#aa97b6">UN PARCOURS PENSÉ POUR VOUS</text><text x="24" y="179" font-family="sans-serif" font-size="29" font-weight="600" letter-spacing="-1" fill="#654d76">Chaque étape</text><text x="24" y="213" font-family="sans-serif" font-size="29" font-weight="600" letter-spacing="-1" fill="#654d76">compte.</text>
+<rect x="23" y="239" width="252" height="128" rx="15" fill="#8f72a6"/><circle cx="235" cy="260" r="55" fill="#b39ac6" opacity=".25"/><path d="M44 267h10m-5-5v10" stroke="#ece1f4" stroke-width="1.5"/><text x="42" y="300" font-family="sans-serif" font-size="17" font-weight="600" fill="#fbf7ff">Mon parcours de santé</text><text x="42" y="324" font-family="sans-serif" font-size="10" fill="#e0d1eb">Une expérience claire et bienveillante.</text><path d="M42 343h34m-5-5 5 5-5 5" stroke="#e9dbf3"/>
+<text x="25" y="402" font-family="sans-serif" font-size="13" font-weight="600" fill="#735b84">Vos repères</text>
+<rect x="23" y="421" width="120" height="104" rx="11" fill="#f0eaf5"/><rect x="154" y="421" width="120" height="104" rx="11" fill="#eef0e9"/>
+<path d="M49 443c-8-9-17 2-10 10l10 10 10-10c7-8-2-19-10-10Z" stroke="#a38ab3" stroke-width="1.4"/><text x="36" y="490" font-family="sans-serif" font-size="11" fill="#856b99">Suivi maternel</text><rect x="170" y="441" width="21" height="21" rx="4" stroke="#99a486" stroke-width="1.4"/><path d="M175 437v8m11-8v8m-16 4h21" stroke="#99a486" stroke-width="1.4"/><text x="168" y="490" font-family="sans-serif" font-size="11" fill="#82916f">Vaccination</text>
+<path d="M111 558h76" stroke="#c7bbd0" stroke-width="4" stroke-linecap="round"/>
+</g>
+<rect x="363" y="482" width="205" height="59" rx="10" fill="#f9f6fb" filter="url(#s)"/><circle cx="391" cy="512" r="13" fill="#eee4f4"/><path d="m385 512 4 4 8-9" stroke="#9478a8" stroke-width="1.6"/><text x="414" y="508" font-family="sans-serif" font-size="10" fill="#7b628d">UNE APPROCHE HUMAINE</text><text x="414" y="525" font-family="sans-serif" font-size="9" fill="#aa98b7">Analyse · Parcours · Interface</text>
+</svg>
